@@ -1,6 +1,6 @@
 ---
 name: review-social-and-ad-results
-description: Read and explain a company's results with Brand Autonomy, from social posts, Meta Ads, LinkedIn Ads, TikTok Ads, Google Analytics and Search Console. Use when the person asks how the company's posts, campaigns, ad spending, leads or website visits are going, wants a weekly or monthly report on them, or asks to change one of its campaigns.
+description: Read and explain a company's results with Brand Autonomy, from social posts, Meta Ads, LinkedIn Ads, TikTok Ads, Google Analytics and Search Console, and change its ad campaigns when asked. Use when the person asks how the company's posts, campaigns, ad spending, leads or website visits are going, wants a weekly or monthly report on them, or asks to change one of its campaigns.
 ---
 
 # Review results
@@ -24,7 +24,7 @@ Answer in the person's language, in plain words. Explain a technical term the fi
 
 ## Change a campaign
 
-Reading never changes anything. If the person asks for a change:
+The same service can also create, start, pause and change campaigns, and a campaign can spend money. When the person asks for a change:
 
 1. Check that the change is available for that channel and that company. Not every channel allows the same changes. If it is not available, say so and stop.
 2. Prepare exactly the change they asked for. Ask for the amount or the dates only when that change needs them. Never choose a budget for them.

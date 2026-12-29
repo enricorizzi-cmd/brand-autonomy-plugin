@@ -31,4 +31,4 @@ The Brand Kit holds the tone of voice, what to say and what not to say. Prices, 
 
 ## A good first result
 
-When at least one channel is connected, offer to prepare one post in the company's tone, as a draft. A draft does not go out. Publishing needs a clear request from the person.
+When at least one channel is connected, offer to prepare one post in the company's tone, as a draft. A saved draft is written in the Brand Autonomy calendar. Publishing needs a clear request from the person.

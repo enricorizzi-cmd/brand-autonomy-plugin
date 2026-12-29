@@ -1,8 +1,8 @@
 {
   "name": "brand-autonomy",
   "displayName": "Brand Autonomy",
-  "version": "1.0.1",
-  "description": "Collega Claude ai social della tua azienda: pubblica e programma su Facebook, Instagram e LinkedIn, rispondi ai clienti e controlla le campagne Meta Ads. Connect Claude to your company's social media accounts and Meta Ads.",
+  "version": "1.0.2",
+  "description": "Collega Claude ai social della tua azienda: su tua richiesta pubblica e programma post, invia risposte ai clienti e modifica le campagne Meta Ads, che possono spendere denaro. On your request it publishes and schedules posts, sends replies to customers and changes Meta Ads campaigns, which can spend money.",
   "author": {
     "name": "Enrico Rizzi",
     "url": "https://brandautonomy.it"
