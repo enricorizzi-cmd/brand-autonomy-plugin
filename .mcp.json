@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "brand-autonomy": {
+      "type": "http",
+      "url": "https://brandautonomy.it/mcp"
+    }
+  }
+}

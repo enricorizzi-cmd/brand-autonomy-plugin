@@ -1,0 +1,28 @@
+{
+  "name": "brand-autonomy",
+  "displayName": "Brand Autonomy",
+  "version": "1.0.0",
+  "description": "Collega Claude ai social della tua azienda: pubblica e programma su Facebook, Instagram e LinkedIn, rispondi ai clienti e controlla le campagne Meta Ads. Connect Claude to your company's social media accounts and Meta Ads.",
+  "author": {
+    "name": "Enrico Rizzi",
+    "url": "https://brandautonomy.it"
+  },
+  "homepage": "https://brandautonomy.it",
+  "repository": "https://github.com/enricorizzi-cmd/brand-autonomy-plugin",
+  "keywords": [
+    "social-media",
+    "facebook",
+    "instagram",
+    "linkedin",
+    "meta-ads",
+    "marketing",
+    "scheduling",
+    "whatsapp-business",
+    "google-business-profile"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://brandautonomy.it/guide/facebook-instagram-dalla-chat",
+  "supportUrl": "https://brandautonomy.it/support",
+  "privacyPolicyUrl": "https://brandautonomy.it/privacy",
+  "termsOfServiceUrl": "https://brandautonomy.it/terms"
+}
