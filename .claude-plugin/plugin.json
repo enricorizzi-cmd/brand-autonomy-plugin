@@ -20,7 +20,7 @@
     "whatsapp-business",
     "google-business-profile"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://brandautonomy.it/guide/facebook-instagram-dalla-chat",
   "supportUrl": "https://brandautonomy.it/support",
   "privacyPolicyUrl": "https://brandautonomy.it/privacy",
